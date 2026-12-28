@@ -64,16 +64,20 @@ a{color:inherit;text-decoration:none}
 .meth-icon{font-size:18px;margin-bottom:6px}
 .meth-title{font-size:12px;font-weight:600;margin-bottom:4px}
 .meth-desc{font-size:11px;color:var(--muted);line-height:1.5}
-.regime-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.regime-item{background:var(--bg2);border:1px solid var(--border);border-radius:5px;padding:12px 14px}
-.regime-cond{font-size:11px;font-weight:700;color:var(--muted);margin-bottom:3px;letter-spacing:.05em}
-.regime-name{font-size:12px;font-weight:600;margin-bottom:3px}
-.regime-rule{font-size:10px;color:var(--muted)}
+.type-intro{font-size:12px;color:var(--muted);line-height:1.7;margin-bottom:14px;max-width:680px}
+.type-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px}
+.type-item{background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:14px 16px}
+.type-num{font-size:10px;font-weight:700;color:var(--muted);letter-spacing:.08em;margin-bottom:4px}
+.type-name{font-size:13px;font-weight:600;margin-bottom:6px}
+.type-test{font-size:11px;color:var(--text);line-height:1.5;margin-bottom:6px}
+.type-next{font-size:11px;color:var(--muted);line-height:1.5}
+.speed-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
 footer{border-top:1px solid var(--border);padding:24px 32px;text-align:center;font-size:11px;color:var(--muted);line-height:1.7}
 @media(max-width:600px){
 .hero,.nav,.content{padding-left:16px;padding-right:16px}
 .meth-grid{grid-template-columns:1fr 1fr}
-.regime-grid{grid-template-columns:1fr 1fr}
+.type-grid{grid-template-columns:1fr}
+.speed-grid{grid-template-columns:1fr}
 .status-row{gap:10px}
 }
 </style>
@@ -85,19 +89,19 @@ footer{border-top:1px solid var(--border);padding:24px 32px;text-align:center;fo
 <span class="badge bg">Pre-Market Map</span>
 <span class="badge bd">0DTE DEX / SKEW</span>
 <span class="badge bd">6 Day Types</span>
-<span class="badge bd">RTH Morning Only</span>
+<span class="badge bd">RTH Session</span>
 <span class="badge bd">NQ / MNQ Futures</span>
 </div>
 <h1>NQ Futures <span>Pre-Market Structural Analysis</span></h1>
 <p class="hero-sub">
 A systematic study of NQ/MNQ futures sessions read from 0DTE NDX dealer positioning (DEX) and put protection (SKEW).
 The pre-market map sets the levels; the open print sets the day type; each 15-minute print confirms or changes it.
-Trading window: 9:30 AM – 12:30 PM New York Time (the 12:00 print is the last trade print).
+Trading window: the full RTH session, New York Time.
 </p>
 <div class="status-row">
 <div class="status-item">
 <div class="status-label">Case Studies</div>
-<div class="status-val">131</div>
+<div class="status-val">132</div>
 <div class="status-sub">Published · Growing</div>
 </div>
 </div>
@@ -113,6 +117,31 @@ Trading window: 9:30 AM – 12:30 PM New York Time (the 12:00 print is the last 
 <div class="meth-item"><div class="meth-icon">📊</div><div class="meth-title">VXN Check</div><div class="meth-desc">Anchor-based σ bands (skew-adjusted or blend) — a cross-check when the prints are unclear, not a trade signal. VXN extremes against price extremes.</div></div>
 </div>
 <div class="section-hdr">02&nbsp;&nbsp;Case Studies</div>
+
+<!-- DEC 23 2026 -->
+<a class="case-card" href="2026-12-23_Call-Chase-From-the-945-Print-SKEW-Near-Zero-in-the-Afternoon-Destination-28059-Tagged-Run-to-28185.html">
+<div class="case-top">
+<div class="case-date">Wednesday December 23, 2026 · RTH 9:30 AM NY · March contract</div>
+<div class="case-badges">
+<span class="badge ba">Day Type: Call Chase · Hedged (AM) → Unhedged (PM)</span>
+<span class="badge bg">10:00 Lid 27,989 Tagged · SKEW Bought ✅</span>
+<span class="badge bg">10:15 Pullback Low · Calls Held ✅</span>
+<span class="badge bg">12:15 SKEW Below Zero → Unhedged ✅</span>
+<span class="badge bg">15:15 Last Cash → Run to 28,185 ✅</span>
+</div>
+</div>
+<div class="case-title">Call Chase From the 9:45 Print: SKEW Near Zero in the Afternoon, Destination 28,059 Tagged, Run to 28,185</div>
+<div class="case-desc">
+On the last full session before Christmas, the 9:30 walls sat inside 50 points and the open print was 50 / 50 near price, so it was not counted. From the 9:45 print the call side was clean on every print: the largest call 28,059 far above price grew threefold and the puts above switched to calls — a Call Chase. At 10:00 the lid 27,989, the largest call DEX on the print, was tagged with SKEW bought, and the pullback swept to 27,838; SKEW was cashed by half there while the contract count showed the calls above held and kept adding — a pullback, not a turn. After a pin at the 27,939–27,949 calls under the lid, SKEW was cashed below zero at 12:15 and stayed under 0.10 all afternoon. Price stepped through the lid to the destination 28,059, and after the last cash at 15:15 a σ jump carried it to 28,185, 4 under the 28,189 call DEX.
+</div>
+<div class="case-levels">
+<div class="case-level"><span class="lbl">RTH Open</span><span style="color:var(--blue);">27,768 · on the 9:30 ZG, −79 vs Dec 22</span></div>
+<div class="case-level"><span class="lbl">Session High / Low</span><span style="color:var(--amber);">28,185 (15:45) / 27,701 (9:30)</span></div>
+<div class="case-level"><span class="lbl">Key Prints</span><span style="color:var(--purple);">10:00 lid tagged · 10:15 calls held · 12:15 SKEW below zero · 15:15 last cash</span></div>
+<div class="case-level"><span class="lbl">Close</span><span style="color:var(--green);">28,169 · +110 over the destination · +401 on the open</span></div>
+</div>
+<div class="case-arrow">Open case study →</div>
+</a>
 
 <!-- DEC 22 2026 -->
 <a class="case-card" href="2026-12-22_Inverted-Range-From-the-Open-Print-Put-Chase-From-the-Put-Wall-Retest-to-27596-Turn-at-27696.html">
@@ -3529,30 +3558,34 @@ London session tagged the Cap Line at 30,950 before handing off to New York. NY 
 <div class="case-arrow">Open case study →</div>
 </a>
 
-<div class="section-hdr">03&nbsp;&nbsp;8-Regime Classification Reference</div>
-<div class="regime-grid">
-<div class="regime-item"><div class="regime-cond">Condition 1 / 1B</div><div class="regime-name">Stratospheric Dislocation</div><div class="regime-rule">ZG Distance above +1.5%</div></div>
-<div class="regime-item"><div class="regime-cond">Condition 2</div><div class="regime-name">Zero Gamma Magnet</div><div class="regime-rule">ZG Distance within ±0.2%</div></div>
-<div class="regime-item"><div class="regime-cond">Condition 3</div><div class="regime-name">Negative Gamma Avalanche</div><div class="regime-rule">Spot BELOW ZG Pivot</div></div>
-<div class="regime-item"><div class="regime-cond">Condition 4</div><div class="regime-name">Balanced Distribution</div><div class="regime-rule">Comfortably inside positive gamma</div></div>
-<div class="regime-item"><div class="regime-cond">Condition 5</div><div class="regime-name">Structural Wall Flip</div><div class="regime-rule">High volume wall crossover</div></div>
-<div class="regime-item"><div class="regime-cond">Condition 6</div><div class="regime-name">Multi-Variable Dislocation</div><div class="regime-rule">+0.8% to +1.2% · Heavy anchors below</div></div>
-<div class="regime-item"><div class="regime-cond">Condition 7</div><div class="regime-name">Avalanche-to-Flip</div><div class="regime-rule">+0.2% to +1.5% above ZG</div></div>
-<div class="regime-item"><div class="regime-cond">Condition 8</div><div class="regime-name">Compression Decay</div><div class="regime-rule">Walls converging · volume dying</div></div>
+<div class="section-hdr">03&nbsp;&nbsp;6 Day Types — Reference</div>
+<p class="type-intro">Each session is named from the 0DTE DEX at the open print (9:30–9:45), read against the true call and put walls. The type is kept until a clear change: a strike at a wall switching side or releasing, held for two prints. A one-print flip, a SKEW cash, a sweep or an unwind is not a change. Each type also carries a speed, set by SKEW — the price of put protection.</p>
+<div class="type-grid">
+<div class="type-item"><div class="type-num">TYPE 1</div><div class="type-name" style="color:var(--green);">Call Chase</div><div class="type-test">The largest call DEX sits <b>above</b> price, with nothing of similar size below.</div><div class="type-next">Price is pulled up to that call — the destination — until it is tagged, released or outgrown.</div></div>
+<div class="type-item"><div class="type-num">TYPE 2</div><div class="type-name" style="color:var(--red);">Put Chase</div><div class="type-test">The largest put DEX sits <b>below</b> price, or new puts build below, with nothing of similar size above.</div><div class="type-next">Price is pulled down to that put, destination by destination (D1 → D2 → D3).</div></div>
+<div class="type-item"><div class="type-num">TYPE 3</div><div class="type-name" style="color:var(--amber);">Fork</div><div class="type-test">A call above and a put below, similar in size (within about 2×), both holding or growing.</div><div class="type-next">Two magnets pull both ways — no direction until one side releases.</div></div>
+<div class="type-item"><div class="type-num">TYPE 4</div><div class="type-name" style="color:var(--purple);">Inverted Range</div><div class="type-test">The largest put DEX <b>above</b> price and the largest call DEX <b>below</b> — a box.</div><div class="type-next">The edges hold price inside. A door opens only when an edge strike releases and the book builds on that side.</div></div>
+<div class="type-item"><div class="type-num">TYPE 5</div><div class="type-name" style="color:var(--red);">Put Lid</div><div class="type-test">Price is <b>under all the big puts</b>, with no new puts building below.</div><div class="type-next">The puts above act as a ceiling; the read turns on SKEW — protection held, cashed, or bought back.</div></div>
+<div class="type-item"><div class="type-num">TYPE 6</div><div class="type-name" style="color:var(--green);">Call Floor</div><div class="type-test">Price is <b>over all the big calls</b>, with no new calls building above.</div><div class="type-next">The calls below act as a floor; a pullback often forms an Inverted Range before the next move.</div></div>
 </div>
+<div class="speed-grid">
+<div class="type-item"><div class="type-num">SPEED</div><div class="type-name" style="color:var(--blue);">Hedged · SKEW ≥ 0.10</div><div class="type-next">Protection is held: the move is slow, level by level, with pullbacks.</div></div>
+<div class="type-item"><div class="type-num">SPEED</div><div class="type-name" style="color:var(--amber);">Unhedged · SKEW &lt; 0.10</div><div class="type-next">Protection is thin or negative: the move is fast, with few pullbacks.</div></div>
+</div>
+<p class="type-intro">A pin needs both sides — an Inverted Range, a Fork, or a call and put pair. A one-sided type (a Chase, Put Lid or Call Floor) only pauses. The earliest case studies (June – September 2026) used an older 8-condition classification based on the distance from zero gamma; those cards keep their original labels.</p>
 <div class="section-hdr">04&nbsp;&nbsp;Disclaimer</div>
 <p style="font-size:12px;color:var(--muted);line-height:1.8;max-width:680px;">
 All case studies are for educational and analytical purposes only. Not financial advice.
 All structural levels are derived from options flow and gamma exposure data.
-The pre-market framework is valid only within the RTH morning window
-(9:30 AM – 11:30 AM New York Time). Past structural identification accuracy
+The framework is read across the RTH session
+(9:30 AM – 4:00 PM New York Time). Past structural identification accuracy
 does not guarantee future results. Always manage risk independently.
 </p>
 </div>
 <footer>
-<div>Coarse-to-Fine Structural Tokenization · Institutional Quantitative Options Analysis</div>
+<div>Pre-Market Map · 0DTE DEX / SKEW · 6 Day Types</div>
 <div style="margin-top:4px;">NQ FUTURES PRE-MARKET STRUCTURAL ANALYSIS · RESEARCH PORTFOLIO</div>
-<div style="margin-top:4px;">VALID WINDOW: RTH 9:30 AM – 11:30 AM NEW YORK TIME ONLY</div>
+<div style="margin-top:4px;">TRADING WINDOW: RTH SESSION · 9:30 AM – 4:00 PM NEW YORK TIME</div>
 <div style="margin-top:8px;color:#3a3d48;">For educational purposes only · Not financial advice</div>
 </footer>
 </body>
